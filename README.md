@@ -65,4 +65,5 @@ An aspiring AI Engineer learning programming through practical projects.
 
 ---
 
-*Built with Python as part of my programming learning journey.*
+*Built with Python as part of my programming learning journey.*<img width="1917" height="1077" alt="image" src="https://github.com/user-attachments/assets/c031fd98-6c11-462d-8633-7e766f59bf0c" />
+
