@@ -66,6 +66,6 @@ An aspiring AI Engineer learning programming through practical projects.
 ---
 
 ## 📸 Game Preview
+<img width="770" height="797" alt="Screenshot 2026-12-04 142507" src="https://github.com/user-attachments/assets/1e0792b7-cdcd-45c2-b07e-b1cffd4a112a" />
 
-![Snake Game](snake-game.png)
 
